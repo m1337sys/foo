@@ -1,0 +1,21 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Swagger XSS Test",
+    "version": "1.0.0",
+    "description": "<h1>XSS_TEST_INFO</h1>"
+  },
+  "paths": {
+    "/test": {
+      "get": {
+        "summary": "<h2>XSS_TEST_SUMMARY</h2>",
+        "description": "<img src=x alt='XSS_TEST_IMAGE'>",
+        "responses": {
+          "200": {
+            "description": "<svg>XSS_TEST_RESPONSE</svg>"
+          }
+        }
+      }
+    }
+  }
+}
